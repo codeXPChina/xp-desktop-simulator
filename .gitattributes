@@ -1,0 +1,16 @@
+# 统一换行，二进制文件不参与 diff
+* text=auto
+
+*.cpp text eol=crlf
+*.h   text eol=crlf
+*.md  text eol=lf
+*.ps1 text eol=crlf
+*.html text eol=lf
+
+*.exe binary
+*.zip binary
+*.ico binary
+*.png binary
+*.jpg binary
+*.wav binary
+*.res binary
